@@ -1,0 +1,23 @@
+{
+  "name": "chat",
+  "version": "1.0.0",
+  "description": "This project is a foundational \"Hello, World!\" for real-time web communication using WebSockets. It consists of a simple Node.js backend server and an HTML/JavaScript frontend client. The application allows multiple users to connect and exchange messages in real-time, which are broadcast to all other connected users.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mudistrying/chat-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mudistrying/chat-app/issues"
+  },
+  "homepage": "https://github.com/mudistrying/chat-app#readme",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
